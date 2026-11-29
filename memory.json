@@ -1475,5 +1475,33 @@
     "first_seen": "2026-11-29T06:10:14.862598+00:00",
     "last_seen": "2026-11-29T06:10:14.862598+00:00",
     "breakout_alerted": false
+  },
+  "gh_1467736489": {
+    "title": "clipy-recorder/clipy",
+    "stars": 1143,
+    "first_seen": "2026-11-29T20:03:48.132842+00:00",
+    "last_seen": "2026-11-29T20:03:48.132842+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1473655200": {
+    "title": "BrawEmbed123/bybit-signal-trading-bot",
+    "stars": 210,
+    "first_seen": "2026-11-29T20:03:48.132842+00:00",
+    "last_seen": "2026-11-29T20:03:48.132842+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50690685": {
+    "title": "Why I can't sell you a €1 email inbox",
+    "stars": 216,
+    "first_seen": "2026-11-29T20:03:48.132842+00:00",
+    "last_seen": "2026-11-29T20:03:48.132842+00:00",
+    "breakout_alerted": false
+  },
+  "ph_c79b0dba6b9d5b950876": {
+    "title": "Bobble.do",
+    "stars": 0,
+    "first_seen": "2026-11-29T20:03:48.132842+00:00",
+    "last_seen": "2026-11-29T20:03:48.132842+00:00",
+    "breakout_alerted": false
   }
 }
