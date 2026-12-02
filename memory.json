@@ -1566,5 +1566,33 @@
     "first_seen": "2026-12-01T01:21:59.243811+00:00",
     "last_seen": "2026-12-01T01:21:59.243811+00:00",
     "breakout_alerted": false
+  },
+  "gh_1474678664": {
+    "title": "Root0ne/gguf-radar",
+    "stars": 590,
+    "first_seen": "2026-12-02T01:32:32.188329+00:00",
+    "last_seen": "2026-12-02T01:32:32.188329+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1477358951": {
+    "title": "marblekilnwork/metamask-sniper-bot",
+    "stars": 378,
+    "first_seen": "2026-12-02T01:32:32.188329+00:00",
+    "last_seen": "2026-12-02T01:32:32.188329+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50719485": {
+    "title": "ATProto's private data protocol is now in beta",
+    "stars": 225,
+    "first_seen": "2026-12-02T01:32:32.188329+00:00",
+    "last_seen": "2026-12-02T01:32:32.188329+00:00",
+    "breakout_alerted": false
+  },
+  "ph_524935ecbc5a51da6664": {
+    "title": "Upgaze",
+    "stars": 0,
+    "first_seen": "2026-12-02T01:32:32.188329+00:00",
+    "last_seen": "2026-12-02T01:32:32.188329+00:00",
+    "breakout_alerted": false
   }
 }
