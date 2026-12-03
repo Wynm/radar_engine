@@ -1594,5 +1594,40 @@
     "first_seen": "2026-12-02T01:32:32.188329+00:00",
     "last_seen": "2026-12-02T01:32:32.188329+00:00",
     "breakout_alerted": false
+  },
+  "gh_1481116531": {
+    "title": "wrong-nebula/forma",
+    "stars": 1804,
+    "first_seen": "2026-12-03T06:31:33.187877+00:00",
+    "last_seen": "2026-12-03T06:31:33.187877+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1474610430": {
+    "title": "1Deadpool-g1/hyperliquid-perp-market-maker-bot-baveron",
+    "stars": 178,
+    "first_seen": "2026-12-03T06:31:33.187877+00:00",
+    "last_seen": "2026-12-03T06:31:33.187877+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50736464": {
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "stars": 647,
+    "first_seen": "2026-12-03T06:31:33.187877+00:00",
+    "last_seen": "2026-12-03T06:31:33.187877+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bfdc204263a05165f415": {
+    "title": "Thrivea",
+    "stars": 0,
+    "first_seen": "2026-12-03T06:31:33.187877+00:00",
+    "last_seen": "2026-12-03T06:31:33.187877+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.04349": {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "stars": 23,
+    "first_seen": "2026-12-03T06:31:33.187877+00:00",
+    "last_seen": "2026-12-03T06:31:33.187877+00:00",
+    "breakout_alerted": false
   }
 }
