@@ -1664,5 +1664,33 @@
     "first_seen": "2026-12-04T07:35:54.917905+00:00",
     "last_seen": "2026-12-04T07:35:54.917905+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482049523": {
+    "title": "sarvarbekabdupattoyev/dictator-win",
+    "stars": 750,
+    "first_seen": "2026-12-04T20:27:28.653073+00:00",
+    "last_seen": "2026-12-04T20:27:28.653073+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1477758234": {
+    "title": "gee-fox/geefox",
+    "stars": 175,
+    "first_seen": "2026-12-04T20:27:28.653073+00:00",
+    "last_seen": "2026-12-04T20:27:28.653073+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50762585": {
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "stars": 510,
+    "first_seen": "2026-12-04T20:27:28.653073+00:00",
+    "last_seen": "2026-12-04T20:27:28.653073+00:00",
+    "breakout_alerted": false
+  },
+  "ph_11f567c93a04ebe53f7f": {
+    "title": "MAI Transcribe 2.5",
+    "stars": 0,
+    "first_seen": "2026-12-04T20:27:28.653073+00:00",
+    "last_seen": "2026-12-04T20:27:28.653073+00:00",
+    "breakout_alerted": false
   }
 }
