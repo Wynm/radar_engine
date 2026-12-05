@@ -1692,5 +1692,33 @@
     "first_seen": "2026-12-04T20:27:28.653073+00:00",
     "last_seen": "2026-12-04T20:27:28.653073+00:00",
     "breakout_alerted": false
+  },
+  "gh_1477611577": {
+    "title": "xuliang2024/wechat-notify-agent",
+    "stars": 472,
+    "first_seen": "2026-12-05T06:35:17.325771+00:00",
+    "last_seen": "2026-12-05T06:35:17.325771+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1476592085": {
+    "title": "ojytebuwolakoru/reddit-scraper",
+    "stars": 88,
+    "first_seen": "2026-12-05T06:35:17.325771+00:00",
+    "last_seen": "2026-12-05T06:35:17.325771+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50768834": {
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "stars": 434,
+    "first_seen": "2026-12-05T06:35:17.325771+00:00",
+    "last_seen": "2026-12-05T06:35:17.325771+00:00",
+    "breakout_alerted": false
+  },
+  "ph_e0874422a04f6ca26ab7": {
+    "title": "Pictory",
+    "stars": 0,
+    "first_seen": "2026-12-05T06:35:17.325771+00:00",
+    "last_seen": "2026-12-05T06:35:17.325771+00:00",
+    "breakout_alerted": false
   }
 }
