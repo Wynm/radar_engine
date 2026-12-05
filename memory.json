@@ -1720,5 +1720,40 @@
     "first_seen": "2026-12-05T06:35:17.325771+00:00",
     "last_seen": "2026-12-05T06:35:17.325771+00:00",
     "breakout_alerted": false
+  },
+  "gh_1483645702": {
+    "title": "rinbayconra1977/mit-institute-free-ai-api",
+    "stars": 827,
+    "first_seen": "2026-12-05T19:59:58.758957+00:00",
+    "last_seen": "2026-12-05T19:59:58.758957+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1484599603": {
+    "title": "mogons/post-quantum-cryptography-rs",
+    "stars": 62,
+    "first_seen": "2026-12-05T19:59:58.758957+00:00",
+    "last_seen": "2026-12-05T19:59:58.758957+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1484351618": {
+    "title": "ObsidianPacker/crypto-grid-bot",
+    "stars": 177,
+    "first_seen": "2026-12-05T19:59:58.758957+00:00",
+    "last_seen": "2026-12-05T19:59:58.758957+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50775641": {
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "stars": 428,
+    "first_seen": "2026-12-05T19:59:58.758957+00:00",
+    "last_seen": "2026-12-05T19:59:58.758957+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0ac1be6cb54e4b1e8906": {
+    "title": "Wispr Flow Canto-2",
+    "stars": 0,
+    "first_seen": "2026-12-05T19:59:58.758957+00:00",
+    "last_seen": "2026-12-05T19:59:58.758957+00:00",
+    "breakout_alerted": false
   }
 }
