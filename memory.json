@@ -1755,5 +1755,33 @@
     "first_seen": "2026-12-05T19:59:58.758957+00:00",
     "last_seen": "2026-12-05T19:59:58.758957+00:00",
     "breakout_alerted": false
+  },
+  "gh_1483664307": {
+    "title": "okimesem1983/blender-ai-mcp-addon",
+    "stars": 1196,
+    "first_seen": "2026-12-06T06:21:41.509549+00:00",
+    "last_seen": "2026-12-06T06:21:41.509549+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1484351621": {
+    "title": "NeutronManagerTempo/crypto-portfolio-tracker",
+    "stars": 177,
+    "first_seen": "2026-12-06T06:21:41.509549+00:00",
+    "last_seen": "2026-12-06T06:21:41.509549+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50780836": {
+    "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+    "stars": 111,
+    "first_seen": "2026-12-06T06:21:41.509549+00:00",
+    "last_seen": "2026-12-06T06:21:41.509549+00:00",
+    "breakout_alerted": false
+  },
+  "ph_31dcbe15558740737513": {
+    "title": "ROOTKey MCP",
+    "stars": 0,
+    "first_seen": "2026-12-06T06:21:41.509549+00:00",
+    "last_seen": "2026-12-06T06:21:41.509549+00:00",
+    "breakout_alerted": false
   }
 }
