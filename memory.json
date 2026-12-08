@@ -1846,5 +1846,26 @@
     "first_seen": "2026-12-07T06:50:52.351574+00:00",
     "last_seen": "2026-12-07T06:50:52.351574+00:00",
     "breakout_alerted": false
+  },
+  "gh_1482595583": {
+    "title": "EL4CTEO/rust-blender-mcp",
+    "stars": 756,
+    "first_seen": "2026-12-08T01:29:38.874227+00:00",
+    "last_seen": "2026-12-08T01:29:38.874227+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50796504": {
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "stars": 159,
+    "first_seen": "2026-12-08T01:29:38.874227+00:00",
+    "last_seen": "2026-12-08T01:29:38.874227+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bf8296075b51b74da638": {
+    "title": "Featurebase",
+    "stars": 0,
+    "first_seen": "2026-12-08T01:29:38.874227+00:00",
+    "last_seen": "2026-12-08T01:29:38.874227+00:00",
+    "breakout_alerted": false
   }
 }
