@@ -1867,5 +1867,33 @@
     "first_seen": "2026-12-08T01:29:38.874227+00:00",
     "last_seen": "2026-12-08T01:29:38.874227+00:00",
     "breakout_alerted": false
+  },
+  "gh_1486665636": {
+    "title": "sai2fast/zword",
+    "stars": 1076,
+    "first_seen": "2026-12-08T17:49:58.995445+00:00",
+    "last_seen": "2026-12-08T17:49:58.995445+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1486672586": {
+    "title": "seleniumdbt/hyperliquid-trading-bot",
+    "stars": 100,
+    "first_seen": "2026-12-08T17:49:58.995445+00:00",
+    "last_seen": "2026-12-08T17:49:58.995445+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50809429": {
+    "title": "Australia Post hacked, data of 5M customers accessed",
+    "stars": 101,
+    "first_seen": "2026-12-08T17:49:58.995445+00:00",
+    "last_seen": "2026-12-08T17:49:58.995445+00:00",
+    "breakout_alerted": false
+  },
+  "ph_31d392bfe985d5c5ab75": {
+    "title": "Makelead",
+    "stars": 0,
+    "first_seen": "2026-12-08T17:49:58.995445+00:00",
+    "last_seen": "2026-12-08T17:49:58.995445+00:00",
+    "breakout_alerted": false
   }
 }
