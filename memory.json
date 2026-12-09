@@ -1916,5 +1916,26 @@
     "first_seen": "2026-12-09T03:24:04.041836+00:00",
     "last_seen": "2026-12-09T03:24:04.041836+00:00",
     "breakout_alerted": false
+  },
+  "gh_1485631459": {
+    "title": "QwinkleTee/fastsh",
+    "stars": 1522,
+    "first_seen": "2026-12-09T20:09:58.897182+00:00",
+    "last_seen": "2026-12-09T20:09:58.897182+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50823377": {
+    "title": "Theta – A foundation model trained on neural network weights directly",
+    "stars": 377,
+    "first_seen": "2026-12-09T20:09:58.897182+00:00",
+    "last_seen": "2026-12-09T20:09:58.897182+00:00",
+    "breakout_alerted": false
+  },
+  "ph_c169ccf8078dbf975f4b": {
+    "title": "Viktor Jobs",
+    "stars": 0,
+    "first_seen": "2026-12-09T20:09:58.897182+00:00",
+    "last_seen": "2026-12-09T20:09:58.897182+00:00",
+    "breakout_alerted": false
   }
 }
