@@ -1895,5 +1895,26 @@
     "first_seen": "2026-12-08T17:49:58.995445+00:00",
     "last_seen": "2026-12-08T17:49:58.995445+00:00",
     "breakout_alerted": false
+  },
+  "gh_1488328168": {
+    "title": "narirysu1971/tallyforge",
+    "stars": 75,
+    "first_seen": "2026-12-09T03:24:04.041836+00:00",
+    "last_seen": "2026-12-09T03:24:04.041836+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50813672": {
+    "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+    "stars": 242,
+    "first_seen": "2026-12-09T03:24:04.041836+00:00",
+    "last_seen": "2026-12-09T03:24:04.041836+00:00",
+    "breakout_alerted": false
+  },
+  "ph_a2efaa8af1e5ecc86078": {
+    "title": "Evals by Agnost AI",
+    "stars": 0,
+    "first_seen": "2026-12-09T03:24:04.041836+00:00",
+    "last_seen": "2026-12-09T03:24:04.041836+00:00",
+    "breakout_alerted": false
   }
 }
