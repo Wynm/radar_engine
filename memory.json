@@ -1965,5 +1965,33 @@
     "first_seen": "2026-12-10T13:32:26.857863+00:00",
     "last_seen": "2026-12-10T13:32:26.857863+00:00",
     "breakout_alerted": false
+  },
+  "gh_1484743156": {
+    "title": "Covex-Code/covex-neuron",
+    "stars": 3012,
+    "first_seen": "2026-12-11T08:58:25.523613+00:00",
+    "last_seen": "2026-12-11T08:58:25.523613+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50848787": {
+    "title": "Is your son an open source AI hacker?",
+    "stars": 350,
+    "first_seen": "2026-12-11T08:58:25.523613+00:00",
+    "last_seen": "2026-12-11T08:58:25.523613+00:00",
+    "breakout_alerted": false
+  },
+  "ph_7a857681ba1510495606": {
+    "title": "Koyal TTS by Plivo",
+    "stars": 0,
+    "first_seen": "2026-12-11T08:58:25.523613+00:00",
+    "last_seen": "2026-12-11T08:58:25.523613+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.16851": {
+    "title": "Planopolis: From a Single Layout to a Realistic 3D Urban World",
+    "stars": 25,
+    "first_seen": "2026-12-11T08:58:25.523613+00:00",
+    "last_seen": "2026-12-11T08:58:25.523613+00:00",
+    "breakout_alerted": false
   }
 }
