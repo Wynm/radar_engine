@@ -1993,5 +1993,33 @@
     "first_seen": "2026-12-11T08:58:25.523613+00:00",
     "last_seen": "2026-12-11T08:58:25.523613+00:00",
     "breakout_alerted": false
+  },
+  "gh_1491559010": {
+    "title": "51bodila/all-uncensored-ai",
+    "stars": 5204,
+    "first_seen": "2026-12-12T05:22:44.923517+00:00",
+    "last_seen": "2026-12-12T05:22:44.923517+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50855968": {
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "stars": 193,
+    "first_seen": "2026-12-12T05:22:44.923517+00:00",
+    "last_seen": "2026-12-12T05:22:44.923517+00:00",
+    "breakout_alerted": false
+  },
+  "ph_3c8b175517a2bd735f64": {
+    "title": "Vibe Kids",
+    "stars": 0,
+    "first_seen": "2026-12-12T05:22:44.923517+00:00",
+    "last_seen": "2026-12-12T05:22:44.923517+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.16694": {
+    "title": "Edit What Matters: Context-Aware Sparse Inference for Visual Editing",
+    "stars": 23,
+    "first_seen": "2026-12-12T05:22:44.923517+00:00",
+    "last_seen": "2026-12-12T05:22:44.923517+00:00",
+    "breakout_alerted": false
   }
 }
