@@ -2021,5 +2021,40 @@
     "first_seen": "2026-12-12T05:22:44.923517+00:00",
     "last_seen": "2026-12-12T05:22:44.923517+00:00",
     "breakout_alerted": false
+  },
+  "gh_1488346047": {
+    "title": "erkamyaman/sleepytoken",
+    "stars": 1055,
+    "first_seen": "2026-12-12T21:44:23.776728+00:00",
+    "last_seen": "2026-12-12T21:44:23.776728+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1492927714": {
+    "title": "blsssdsavip/ai-trading-desk",
+    "stars": 88,
+    "first_seen": "2026-12-12T21:44:23.776728+00:00",
+    "last_seen": "2026-12-12T21:44:23.776728+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50863065": {
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "stars": 653,
+    "first_seen": "2026-12-12T21:44:23.776728+00:00",
+    "last_seen": "2026-12-12T21:44:23.776728+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1dfb508fb9a0f1ae4659": {
+    "title": "Amazon Trainium3SR",
+    "stars": 0,
+    "first_seen": "2026-12-12T21:44:23.776728+00:00",
+    "last_seen": "2026-12-12T21:44:23.776728+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2611.38678": {
+    "title": "Causal Self Forcing: Causal Teachers Beat Bidirectional Teachers in Interactive Video Model Distillation",
+    "stars": 27,
+    "first_seen": "2026-12-12T21:44:23.776728+00:00",
+    "last_seen": "2026-12-12T21:44:23.776728+00:00",
+    "breakout_alerted": false
   }
 }
