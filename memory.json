@@ -2056,5 +2056,33 @@
     "first_seen": "2026-12-12T21:44:23.776728+00:00",
     "last_seen": "2026-12-12T21:44:23.776728+00:00",
     "breakout_alerted": false
+  },
+  "gh_1490162767": {
+    "title": "maobao-ai/banana3-25d-parallax",
+    "stars": 1049,
+    "first_seen": "2026-12-13T12:10:06.929405+00:00",
+    "last_seen": "2026-12-13T12:10:06.929405+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50871734": {
+    "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+    "stars": 219,
+    "first_seen": "2026-12-13T12:10:06.929405+00:00",
+    "last_seen": "2026-12-13T12:10:06.929405+00:00",
+    "breakout_alerted": false
+  },
+  "ph_60659341d6baa206eb1a": {
+    "title": "LittlePost",
+    "stars": 0,
+    "first_seen": "2026-12-13T12:10:06.929405+00:00",
+    "last_seen": "2026-12-13T12:10:06.929405+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.17132": {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "stars": 22,
+    "first_seen": "2026-12-13T12:10:06.929405+00:00",
+    "last_seen": "2026-12-13T12:10:06.929405+00:00",
+    "breakout_alerted": false
   }
 }
