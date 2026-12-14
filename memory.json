@@ -2084,5 +2084,47 @@
     "first_seen": "2026-12-13T12:10:06.929405+00:00",
     "last_seen": "2026-12-13T12:10:06.929405+00:00",
     "breakout_alerted": false
+  },
+  "gh_1493205784": {
+    "title": "51bodila/awesome-chatgpt-trading",
+    "stars": 1007,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1490463932": {
+    "title": "OwariKunai/ai-clipping-generator",
+    "stars": 110,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1490495213": {
+    "title": "Palomoysua0509/hyperliquid-trade-bot",
+    "stars": 110,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50883914": {
+    "title": "Young viewers are losing interest in AI-made content",
+    "stars": 411,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
+  },
+  "ph_ffd52091ef959eb39c22": {
+    "title": "BrewPing",
+    "stars": 0,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.17072": {
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "stars": 32,
+    "first_seen": "2026-12-14T07:27:15.843702+00:00",
+    "last_seen": "2026-12-14T07:27:15.843702+00:00",
+    "breakout_alerted": false
   }
 }
