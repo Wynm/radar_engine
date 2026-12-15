@@ -2126,5 +2126,40 @@
     "first_seen": "2026-12-14T07:27:15.843702+00:00",
     "last_seen": "2026-12-14T07:27:15.843702+00:00",
     "breakout_alerted": false
+  },
+  "gh_1488161652": {
+    "title": "mikutyan4/P-Accept",
+    "stars": 1135,
+    "first_seen": "2026-12-15T09:40:59.316686+00:00",
+    "last_seen": "2026-12-15T09:40:59.316686+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1491738306": {
+    "title": "Ramesh1Bafna/quant-trading-bot",
+    "stars": 167,
+    "first_seen": "2026-12-15T09:40:59.316686+00:00",
+    "last_seen": "2026-12-15T09:40:59.316686+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50893169": {
+    "title": "Gemini Agent",
+    "stars": 529,
+    "first_seen": "2026-12-15T09:40:59.316686+00:00",
+    "last_seen": "2026-12-15T09:40:59.316686+00:00",
+    "breakout_alerted": false
+  },
+  "ph_5c3bbfed09700d2b0bb1": {
+    "title": "Nuv1",
+    "stars": 0,
+    "first_seen": "2026-12-15T09:40:59.316686+00:00",
+    "last_seen": "2026-12-15T09:40:59.316686+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.21728": {
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "stars": 33,
+    "first_seen": "2026-12-15T09:40:59.316686+00:00",
+    "last_seen": "2026-12-15T09:40:59.316686+00:00",
+    "breakout_alerted": false
   }
 }
