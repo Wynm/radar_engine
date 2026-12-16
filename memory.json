@@ -2210,5 +2210,33 @@
     "first_seen": "2026-12-16T16:49:14.144900+00:00",
     "last_seen": "2026-12-16T16:49:14.144900+00:00",
     "breakout_alerted": false
+  },
+  "gh_1490952445": {
+    "title": "future-agi/omega",
+    "stars": 1456,
+    "first_seen": "2026-12-16T23:49:51.416731+00:00",
+    "last_seen": "2026-12-16T23:49:51.416731+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498369136": {
+    "title": "Get455by/crypto-trading-bots",
+    "stars": 158,
+    "first_seen": "2026-12-16T23:49:51.416731+00:00",
+    "last_seen": "2026-12-16T23:49:51.416731+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50923985": {
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "stars": 219,
+    "first_seen": "2026-12-16T23:49:51.416731+00:00",
+    "last_seen": "2026-12-16T23:49:51.416731+00:00",
+    "breakout_alerted": false
+  },
+  "ph_9cba64b468023bfd28a0": {
+    "title": "AIDesigner Desktop",
+    "stars": 0,
+    "first_seen": "2026-12-16T23:49:51.416731+00:00",
+    "last_seen": "2026-12-16T23:49:51.416731+00:00",
+    "breakout_alerted": false
   }
 }
