@@ -2161,5 +2161,40 @@
     "first_seen": "2026-12-15T09:40:59.316686+00:00",
     "last_seen": "2026-12-15T09:40:59.316686+00:00",
     "breakout_alerted": false
+  },
+  "gh_1497050842": {
+    "title": "walidboulanouar/freefall",
+    "stars": 9559,
+    "first_seen": "2026-12-16T05:40:37.879551+00:00",
+    "last_seen": "2026-12-16T05:40:37.879551+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1491756621": {
+    "title": "Guntitad016/tradingview-config",
+    "stars": 223,
+    "first_seen": "2026-12-16T05:40:37.879551+00:00",
+    "last_seen": "2026-12-16T05:40:37.879551+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50914441": {
+    "title": "AI attack tools are making margin calls on tech debt",
+    "stars": 85,
+    "first_seen": "2026-12-16T05:40:37.879551+00:00",
+    "last_seen": "2026-12-16T05:40:37.879551+00:00",
+    "breakout_alerted": false
+  },
+  "ph_dbba88a1888ae67417fb": {
+    "title": "Agent Max by Animaker",
+    "stars": 0,
+    "first_seen": "2026-12-16T05:40:37.879551+00:00",
+    "last_seen": "2026-12-16T05:40:37.879551+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.22573": {
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "stars": 21,
+    "first_seen": "2026-12-16T05:40:37.879551+00:00",
+    "last_seen": "2026-12-16T05:40:37.879551+00:00",
+    "breakout_alerted": false
   }
 }
