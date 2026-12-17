@@ -2266,5 +2266,33 @@
     "first_seen": "2026-12-17T04:59:07.812252+00:00",
     "last_seen": "2026-12-17T04:59:07.812252+00:00",
     "breakout_alerted": false
+  },
+  "gh_1499319429": {
+    "title": "SirilLM/siri-llm",
+    "stars": 1115,
+    "first_seen": "2026-12-17T12:34:40.542429+00:00",
+    "last_seen": "2026-12-17T12:34:40.542429+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1498328987": {
+    "title": "LieutenantSteeple/algo-trade-automation-bot",
+    "stars": 71,
+    "first_seen": "2026-12-17T12:34:40.542429+00:00",
+    "last_seen": "2026-12-17T12:34:40.542429+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50921804": {
+    "title": "AI undermines decades of research on effective problem solving",
+    "stars": 533,
+    "first_seen": "2026-12-17T12:34:40.542429+00:00",
+    "last_seen": "2026-12-17T12:34:40.542429+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2611.09218": {
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+    "stars": 25,
+    "first_seen": "2026-12-17T12:34:40.542429+00:00",
+    "last_seen": "2026-12-17T12:34:40.542429+00:00",
+    "breakout_alerted": false
   }
 }
