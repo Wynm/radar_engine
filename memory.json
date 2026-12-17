@@ -2294,5 +2294,33 @@
     "first_seen": "2026-12-17T12:34:40.542429+00:00",
     "last_seen": "2026-12-17T12:34:40.542429+00:00",
     "breakout_alerted": false
+  },
+  "gh_1496612577": {
+    "title": "nexu-io/opentv",
+    "stars": 998,
+    "first_seen": "2026-12-17T21:52:28.863760+00:00",
+    "last_seen": "2026-12-17T21:52:28.863760+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50939439": {
+    "title": "1Password autofill leaked name, email and partial card numbers",
+    "stars": 189,
+    "first_seen": "2026-12-17T21:52:28.863760+00:00",
+    "last_seen": "2026-12-17T21:52:28.863760+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0e33873ddfee1bf3234a": {
+    "title": "Ateve",
+    "stars": 0,
+    "first_seen": "2026-12-17T21:52:28.863760+00:00",
+    "last_seen": "2026-12-17T21:52:28.863760+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.25636": {
+    "title": "Apriel Agent Preview: Efficient Post-Training for Enterprise Agents",
+    "stars": 22,
+    "first_seen": "2026-12-17T21:52:28.863760+00:00",
+    "last_seen": "2026-12-17T21:52:28.863760+00:00",
+    "breakout_alerted": false
   }
 }
