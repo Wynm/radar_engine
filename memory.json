@@ -2322,5 +2322,26 @@
     "first_seen": "2026-12-17T21:52:28.863760+00:00",
     "last_seen": "2026-12-17T21:52:28.863760+00:00",
     "breakout_alerted": false
+  },
+  "gh_1492318696": {
+    "title": "lmdk321321/AI-API-Gateway-Rankings",
+    "stars": 836,
+    "first_seen": "2026-12-18T04:24:57.418135+00:00",
+    "last_seen": "2026-12-18T04:24:57.418135+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50931799": {
+    "title": "Gmail \"Send as\" for third-party accounts is staying",
+    "stars": 125,
+    "first_seen": "2026-12-18T04:24:57.418135+00:00",
+    "last_seen": "2026-12-18T04:24:57.418135+00:00",
+    "breakout_alerted": false
+  },
+  "ph_6c6c4a065d2f413227ce": {
+    "title": "Hermes Mobile",
+    "stars": 0,
+    "first_seen": "2026-12-18T04:24:57.418135+00:00",
+    "last_seen": "2026-12-18T04:24:57.418135+00:00",
+    "breakout_alerted": false
   }
 }
