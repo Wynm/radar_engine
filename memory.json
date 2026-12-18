@@ -2343,5 +2343,33 @@
     "first_seen": "2026-12-18T04:24:57.418135+00:00",
     "last_seen": "2026-12-18T04:24:57.418135+00:00",
     "breakout_alerted": false
+  },
+  "gh_1493713699": {
+    "title": "xsser/agx",
+    "stars": 750,
+    "first_seen": "2026-12-18T12:09:50.769808+00:00",
+    "last_seen": "2026-12-18T12:09:50.769808+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50948647": {
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "stars": 115,
+    "first_seen": "2026-12-18T12:09:50.769808+00:00",
+    "last_seen": "2026-12-18T12:09:50.769808+00:00",
+    "breakout_alerted": false
+  },
+  "ph_36e002e1e52f0573d90e": {
+    "title": "Fredrin",
+    "stars": 0,
+    "first_seen": "2026-12-18T12:09:50.769808+00:00",
+    "last_seen": "2026-12-18T12:09:50.769808+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.23279": {
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "stars": 195,
+    "first_seen": "2026-12-18T12:09:50.769808+00:00",
+    "last_seen": "2026-12-18T12:09:50.769808+00:00",
+    "breakout_alerted": false
   }
 }
