@@ -2427,5 +2427,26 @@
     "first_seen": "2026-12-19T04:19:26.987043+00:00",
     "last_seen": "2026-12-19T04:19:26.987043+00:00",
     "breakout_alerted": false
+  },
+  "gh_1495055625": {
+    "title": "crispens/fanqiecli",
+    "stars": 509,
+    "first_seen": "2026-12-19T11:37:38.773151+00:00",
+    "last_seen": "2026-12-19T11:37:38.773151+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50962809": {
+    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+    "stars": 164,
+    "first_seen": "2026-12-19T11:37:38.773151+00:00",
+    "last_seen": "2026-12-19T11:37:38.773151+00:00",
+    "breakout_alerted": false
+  },
+  "ph_6f5e5908f6ba2c3d61ee": {
+    "title": "Once UI 3.x",
+    "stars": 0,
+    "first_seen": "2026-12-19T11:37:38.773151+00:00",
+    "last_seen": "2026-12-19T11:37:38.773151+00:00",
+    "breakout_alerted": false
   }
 }
