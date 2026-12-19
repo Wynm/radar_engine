@@ -2399,5 +2399,33 @@
     "first_seen": "2026-12-18T21:41:01.817776+00:00",
     "last_seen": "2026-12-18T21:41:01.817776+00:00",
     "breakout_alerted": false
+  },
+  "gh_1498843022": {
+    "title": "voyager-so/physika",
+    "stars": 480,
+    "first_seen": "2026-12-19T04:19:26.987043+00:00",
+    "last_seen": "2026-12-19T04:19:26.987043+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50954030": {
+    "title": "Ask HN: What is the point of LICENCE in the AI age?",
+    "stars": 156,
+    "first_seen": "2026-12-19T04:19:26.987043+00:00",
+    "last_seen": "2026-12-19T04:19:26.987043+00:00",
+    "breakout_alerted": false
+  },
+  "ph_5c64dcf67565843d8254": {
+    "title": "Dex Orchestration",
+    "stars": 0,
+    "first_seen": "2026-12-19T04:19:26.987043+00:00",
+    "last_seen": "2026-12-19T04:19:26.987043+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.25628": {
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "stars": 34,
+    "first_seen": "2026-12-19T04:19:26.987043+00:00",
+    "last_seen": "2026-12-19T04:19:26.987043+00:00",
+    "breakout_alerted": false
   }
 }
