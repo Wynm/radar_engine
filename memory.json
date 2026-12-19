@@ -2448,5 +2448,33 @@
     "first_seen": "2026-12-19T11:37:38.773151+00:00",
     "last_seen": "2026-12-19T11:37:38.773151+00:00",
     "breakout_alerted": false
+  },
+  "gh_1502548912": {
+    "title": "Bndrwe/bob",
+    "stars": 685,
+    "first_seen": "2026-12-19T16:39:30.684274+00:00",
+    "last_seen": "2026-12-19T16:39:30.684274+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1502314263": {
+    "title": "nekt0/free-trading-apis",
+    "stars": 223,
+    "first_seen": "2026-12-19T16:39:30.684274+00:00",
+    "last_seen": "2026-12-19T16:39:30.684274+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50964854": {
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "stars": 155,
+    "first_seen": "2026-12-19T16:39:30.684274+00:00",
+    "last_seen": "2026-12-19T16:39:30.684274+00:00",
+    "breakout_alerted": false
+  },
+  "ph_c8e0ffff3a63e885e8eb": {
+    "title": "Muse Realtime Voice",
+    "stars": 0,
+    "first_seen": "2026-12-19T16:39:30.684274+00:00",
+    "last_seen": "2026-12-19T16:39:30.684274+00:00",
+    "breakout_alerted": false
   }
 }
