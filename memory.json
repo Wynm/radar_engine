@@ -2476,5 +2476,26 @@
     "first_seen": "2026-12-19T16:39:30.684274+00:00",
     "last_seen": "2026-12-19T16:39:30.684274+00:00",
     "breakout_alerted": false
+  },
+  "gh_1496357476": {
+    "title": "rustyardorg/rustyard",
+    "stars": 621,
+    "first_seen": "2026-12-19T20:57:51.779126+00:00",
+    "last_seen": "2026-12-19T20:57:51.779126+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50960304": {
+    "title": "Expanding our safeguards on AI research",
+    "stars": 708,
+    "first_seen": "2026-12-19T20:57:51.779126+00:00",
+    "last_seen": "2026-12-19T20:57:51.779126+00:00",
+    "breakout_alerted": false
+  },
+  "ph_a42770df59d96ec6c9be": {
+    "title": "HeyGen Identity Vault",
+    "stars": 0,
+    "first_seen": "2026-12-19T20:57:51.779126+00:00",
+    "last_seen": "2026-12-19T20:57:51.779126+00:00",
+    "breakout_alerted": false
   }
 }
