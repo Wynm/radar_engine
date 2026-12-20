@@ -2525,5 +2525,19 @@
     "first_seen": "2026-12-20T11:45:43.785664+00:00",
     "last_seen": "2026-12-20T11:45:43.785664+00:00",
     "breakout_alerted": false
+  },
+  "hn_50929628": {
+    "title": "The reconstructed Simula 1986 standard is now available",
+    "stars": 126,
+    "first_seen": "2026-12-20T16:58:24.246025+00:00",
+    "last_seen": "2026-12-20T16:58:24.246025+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bd06ff48e5880b6264f5": {
+    "title": "Morgen MCP",
+    "stars": 0,
+    "first_seen": "2026-12-20T16:58:24.246025+00:00",
+    "last_seen": "2026-12-20T16:58:24.246025+00:00",
+    "breakout_alerted": false
   }
 }
