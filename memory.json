@@ -2497,5 +2497,19 @@
     "first_seen": "2026-12-19T20:57:51.779126+00:00",
     "last_seen": "2026-12-19T20:57:51.779126+00:00",
     "breakout_alerted": false
+  },
+  "hn_50971112": {
+    "title": "Don't pay Claude API rates",
+    "stars": 544,
+    "first_seen": "2026-12-20T04:00:02.889520+00:00",
+    "last_seen": "2026-12-20T04:00:02.889520+00:00",
+    "breakout_alerted": false
+  },
+  "ph_76b9bca4588f9bc0e52d": {
+    "title": "ABBYY FineParser",
+    "stars": 0,
+    "first_seen": "2026-12-20T04:00:02.889520+00:00",
+    "last_seen": "2026-12-20T04:00:02.889520+00:00",
+    "breakout_alerted": false
   }
 }
