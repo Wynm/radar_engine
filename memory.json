@@ -2511,5 +2511,19 @@
     "first_seen": "2026-12-20T04:00:02.889520+00:00",
     "last_seen": "2026-12-20T04:00:02.889520+00:00",
     "breakout_alerted": false
+  },
+  "hn_50974454": {
+    "title": "TypeScript's new Content Mapper API is a big deal",
+    "stars": 205,
+    "first_seen": "2026-12-20T11:45:43.785664+00:00",
+    "last_seen": "2026-12-20T11:45:43.785664+00:00",
+    "breakout_alerted": false
+  },
+  "ph_a1c2bb04b674e6a9a213": {
+    "title": "Perch",
+    "stars": 0,
+    "first_seen": "2026-12-20T11:45:43.785664+00:00",
+    "last_seen": "2026-12-20T11:45:43.785664+00:00",
+    "breakout_alerted": false
   }
 }
