@@ -2560,5 +2560,19 @@
     "first_seen": "2026-12-20T21:12:44.349347+00:00",
     "last_seen": "2026-12-20T21:12:44.349347+00:00",
     "breakout_alerted": false
+  },
+  "hn_50983657": {
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "stars": 314,
+    "first_seen": "2026-12-21T04:32:20.108189+00:00",
+    "last_seen": "2026-12-21T04:32:20.108189+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b51b5db5a87f89caf622": {
+    "title": "Hue",
+    "stars": 0,
+    "first_seen": "2026-12-21T04:32:20.108189+00:00",
+    "last_seen": "2026-12-21T04:32:20.108189+00:00",
+    "breakout_alerted": false
   }
 }
