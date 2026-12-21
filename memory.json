@@ -2574,5 +2574,12 @@
     "first_seen": "2026-12-21T04:32:20.108189+00:00",
     "last_seen": "2026-12-21T04:32:20.108189+00:00",
     "breakout_alerted": false
+  },
+  "ph_3ef772314c74a45a4791": {
+    "title": "Raycast Agents",
+    "stars": 0,
+    "first_seen": "2026-12-21T14:30:46.450847+00:00",
+    "last_seen": "2026-12-21T14:30:46.450847+00:00",
+    "breakout_alerted": false
   }
 }
