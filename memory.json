@@ -2581,5 +2581,33 @@
     "first_seen": "2026-12-21T14:30:46.450847+00:00",
     "last_seen": "2026-12-21T14:30:46.450847+00:00",
     "breakout_alerted": false
+  },
+  "gh_1497961975": {
+    "title": "KhairallahA/awesome-free-ai",
+    "stars": 533,
+    "first_seen": "2026-12-22T00:10:03.568791+00:00",
+    "last_seen": "2026-12-22T00:10:03.568791+00:00",
+    "breakout_alerted": false
+  },
+  "hn_50996047": {
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "stars": 295,
+    "first_seen": "2026-12-22T00:10:03.568791+00:00",
+    "last_seen": "2026-12-22T00:10:03.568791+00:00",
+    "breakout_alerted": false
+  },
+  "ph_35fe90ca9a0d5edb399b": {
+    "title": "SEO MCP by Screpy",
+    "stars": 0,
+    "first_seen": "2026-12-22T00:10:03.568791+00:00",
+    "last_seen": "2026-12-22T00:10:03.568791+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.19990": {
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "stars": 53,
+    "first_seen": "2026-12-22T00:10:03.568791+00:00",
+    "last_seen": "2026-12-22T00:10:03.568791+00:00",
+    "breakout_alerted": false
   }
 }
