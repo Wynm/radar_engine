@@ -2651,5 +2651,33 @@
     "first_seen": "2026-12-22T22:49:02.103623+00:00",
     "last_seen": "2026-12-22T22:49:02.103623+00:00",
     "breakout_alerted": false
+  },
+  "gh_1501907226": {
+    "title": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+    "stars": 593,
+    "first_seen": "2026-12-23T05:10:46.457722+00:00",
+    "last_seen": "2026-12-23T05:10:46.457722+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51016411": {
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "stars": 294,
+    "first_seen": "2026-12-23T05:10:46.457722+00:00",
+    "last_seen": "2026-12-23T05:10:46.457722+00:00",
+    "breakout_alerted": false
+  },
+  "ph_5a9af83743491577d44a": {
+    "title": "rex-chat",
+    "stars": 0,
+    "first_seen": "2026-12-23T05:10:46.457722+00:00",
+    "last_seen": "2026-12-23T05:10:46.457722+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.35593": {
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "stars": 48,
+    "first_seen": "2026-12-23T05:10:46.457722+00:00",
+    "last_seen": "2026-12-23T05:10:46.457722+00:00",
+    "breakout_alerted": false
   }
 }
