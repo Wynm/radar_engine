@@ -2707,5 +2707,19 @@
     "first_seen": "2026-12-23T13:17:23.299014+00:00",
     "last_seen": "2026-12-23T13:17:23.299014+00:00",
     "breakout_alerted": false
+  },
+  "hn_51026332": {
+    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+    "stars": 280,
+    "first_seen": "2026-12-23T22:39:33.110008+00:00",
+    "last_seen": "2026-12-23T22:39:33.110008+00:00",
+    "breakout_alerted": false
+  },
+  "ph_53febc91d45e871a0030": {
+    "title": "Devin for iPhone and iPad",
+    "stars": 0,
+    "first_seen": "2026-12-23T22:39:33.110008+00:00",
+    "last_seen": "2026-12-23T22:39:33.110008+00:00",
+    "breakout_alerted": false
   }
 }
