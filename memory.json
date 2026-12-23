@@ -2679,5 +2679,33 @@
     "first_seen": "2026-12-23T05:10:46.457722+00:00",
     "last_seen": "2026-12-23T05:10:46.457722+00:00",
     "breakout_alerted": false
+  },
+  "gh_1503764845": {
+    "title": "PycKamil/skyfall",
+    "stars": 908,
+    "first_seen": "2026-12-23T13:17:23.299014+00:00",
+    "last_seen": "2026-12-23T13:17:23.299014+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51020354": {
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "stars": 203,
+    "first_seen": "2026-12-23T13:17:23.299014+00:00",
+    "last_seen": "2026-12-23T13:17:23.299014+00:00",
+    "breakout_alerted": false
+  },
+  "ph_07e4721ce318efaab425": {
+    "title": "HNPeek",
+    "stars": 0,
+    "first_seen": "2026-12-23T13:17:23.299014+00:00",
+    "last_seen": "2026-12-23T13:17:23.299014+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.36271": {
+    "title": "RwR: Reconstructing High-Resolution Features without Reconstruction Loss",
+    "stars": 25,
+    "first_seen": "2026-12-23T13:17:23.299014+00:00",
+    "last_seen": "2026-12-23T13:17:23.299014+00:00",
+    "breakout_alerted": false
   }
 }
