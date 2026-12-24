@@ -2777,5 +2777,33 @@
     "first_seen": "2026-12-24T13:26:56.275858+00:00",
     "last_seen": "2026-12-24T13:26:56.275858+00:00",
     "breakout_alerted": false
+  },
+  "gh_1510069953": {
+    "title": "yetone/alma",
+    "stars": 725,
+    "first_seen": "2026-12-24T22:34:51.808435+00:00",
+    "last_seen": "2026-12-24T22:34:51.808435+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51042083": {
+    "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+    "stars": 344,
+    "first_seen": "2026-12-24T22:34:51.808435+00:00",
+    "last_seen": "2026-12-24T22:34:51.808435+00:00",
+    "breakout_alerted": false
+  },
+  "ph_5ef8100d39fc3588deb4": {
+    "title": "git.gp",
+    "stars": 0,
+    "first_seen": "2026-12-24T22:34:51.808435+00:00",
+    "last_seen": "2026-12-24T22:34:51.808435+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.32044": {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "stars": 61,
+    "first_seen": "2026-12-24T22:34:51.808435+00:00",
+    "last_seen": "2026-12-24T22:34:51.808435+00:00",
+    "breakout_alerted": false
   }
 }
