@@ -2721,5 +2721,33 @@
     "first_seen": "2026-12-23T22:39:33.110008+00:00",
     "last_seen": "2026-12-23T22:39:33.110008+00:00",
     "breakout_alerted": false
+  },
+  "gh_1504335604": {
+    "title": "thom-heinrich/piratecontextprotocol",
+    "stars": 551,
+    "first_seen": "2026-12-24T05:16:44.038943+00:00",
+    "last_seen": "2026-12-24T05:16:44.038943+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51022963": {
+    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+    "stars": 315,
+    "first_seen": "2026-12-24T05:16:44.038943+00:00",
+    "last_seen": "2026-12-24T05:16:44.038943+00:00",
+    "breakout_alerted": false
+  },
+  "ph_76a940fe4a3b3c0bc456": {
+    "title": "Claude 3D Builds",
+    "stars": 0,
+    "first_seen": "2026-12-24T05:16:44.038943+00:00",
+    "last_seen": "2026-12-24T05:16:44.038943+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.37536": {
+    "title": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+    "stars": 48,
+    "first_seen": "2026-12-24T05:16:44.038943+00:00",
+    "last_seen": "2026-12-24T05:16:44.038943+00:00",
+    "breakout_alerted": false
   }
 }
