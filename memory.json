@@ -2749,5 +2749,33 @@
     "first_seen": "2026-12-24T05:16:44.038943+00:00",
     "last_seen": "2026-12-24T05:16:44.038943+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507858237": {
+    "title": "erfanzar/inferrax",
+    "stars": 576,
+    "first_seen": "2026-12-24T13:26:56.275858+00:00",
+    "last_seen": "2026-12-24T13:26:56.275858+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51036170": {
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "stars": 262,
+    "first_seen": "2026-12-24T13:26:56.275858+00:00",
+    "last_seen": "2026-12-24T13:26:56.275858+00:00",
+    "breakout_alerted": false
+  },
+  "ph_6234666f331914b41f98": {
+    "title": "21st",
+    "stars": 0,
+    "first_seen": "2026-12-24T13:26:56.275858+00:00",
+    "last_seen": "2026-12-24T13:26:56.275858+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39766": {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "stars": 45,
+    "first_seen": "2026-12-24T13:26:56.275858+00:00",
+    "last_seen": "2026-12-24T13:26:56.275858+00:00",
+    "breakout_alerted": false
   }
 }
