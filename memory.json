@@ -2805,5 +2805,40 @@
     "first_seen": "2026-12-24T22:34:51.808435+00:00",
     "last_seen": "2026-12-24T22:34:51.808435+00:00",
     "breakout_alerted": false
+  },
+  "gh_1506879373": {
+    "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+    "stars": 1144,
+    "first_seen": "2026-12-25T04:59:29.076029+00:00",
+    "last_seen": "2026-12-25T04:59:29.076029+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1510687439": {
+    "title": "Abomination81/magic-scraper",
+    "stars": 131,
+    "first_seen": "2026-12-25T04:59:29.076029+00:00",
+    "last_seen": "2026-12-25T04:59:29.076029+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51027595": {
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "stars": 1245,
+    "first_seen": "2026-12-25T04:59:29.076029+00:00",
+    "last_seen": "2026-12-25T04:59:29.076029+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bc919650b11acb933384": {
+    "title": "Fastdive",
+    "stars": 0,
+    "first_seen": "2026-12-25T04:59:29.076029+00:00",
+    "last_seen": "2026-12-25T04:59:29.076029+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.32186": {
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "stars": 34,
+    "first_seen": "2026-12-25T04:59:29.076029+00:00",
+    "last_seen": "2026-12-25T04:59:29.076029+00:00",
+    "breakout_alerted": false
   }
 }
