@@ -2840,5 +2840,26 @@
     "first_seen": "2026-12-25T04:59:29.076029+00:00",
     "last_seen": "2026-12-25T04:59:29.076029+00:00",
     "breakout_alerted": false
+  },
+  "gh_1509303712": {
+    "title": "zeeekh35k/deepseek-pojia",
+    "stars": 559,
+    "first_seen": "2026-12-25T13:15:26.010769+00:00",
+    "last_seen": "2026-12-25T13:15:26.010769+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51046440": {
+    "title": "Opus had silently removed full protein sequences from our mutation SFT data",
+    "stars": 916,
+    "first_seen": "2026-12-25T13:15:26.010769+00:00",
+    "last_seen": "2026-12-25T13:15:26.010769+00:00",
+    "breakout_alerted": false
+  },
+  "ph_59dcd3ce4688ebfd5ca3": {
+    "title": "Pushary",
+    "stars": 0,
+    "first_seen": "2026-12-25T13:15:26.010769+00:00",
+    "last_seen": "2026-12-25T13:15:26.010769+00:00",
+    "breakout_alerted": false
   }
 }
