@@ -2889,5 +2889,33 @@
     "first_seen": "2026-12-25T22:34:00.788798+00:00",
     "last_seen": "2026-12-25T22:34:00.788798+00:00",
     "breakout_alerted": false
+  },
+  "gh_1511877451": {
+    "title": "context-dot-dev/blood-browser",
+    "stars": 552,
+    "first_seen": "2026-12-26T04:58:08.135209+00:00",
+    "last_seen": "2026-12-26T04:58:08.135209+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1506464702": {
+    "title": "momoq/open-hardware-bom",
+    "stars": 51,
+    "first_seen": "2026-12-26T04:58:08.135209+00:00",
+    "last_seen": "2026-12-26T04:58:08.135209+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51052363": {
+    "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+    "stars": 148,
+    "first_seen": "2026-12-26T04:58:08.135209+00:00",
+    "last_seen": "2026-12-26T04:58:08.135209+00:00",
+    "breakout_alerted": false
+  },
+  "ph_b92a52ce82dfbe7682e1": {
+    "title": "Comilla",
+    "stars": 0,
+    "first_seen": "2026-12-26T04:58:08.135209+00:00",
+    "last_seen": "2026-12-26T04:58:08.135209+00:00",
+    "breakout_alerted": false
   }
 }
