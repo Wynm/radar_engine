@@ -2917,5 +2917,26 @@
     "first_seen": "2026-12-26T04:58:08.135209+00:00",
     "last_seen": "2026-12-26T04:58:08.135209+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507835586": {
+    "title": "malhotradarya/chatdev",
+    "stars": 358,
+    "first_seen": "2026-12-26T12:36:27.293185+00:00",
+    "last_seen": "2026-12-26T12:36:27.293185+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51058031": {
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "stars": 87,
+    "first_seen": "2026-12-26T12:36:27.293185+00:00",
+    "last_seen": "2026-12-26T12:36:27.293185+00:00",
+    "breakout_alerted": false
+  },
+  "ph_9f7995a3750152a769cd": {
+    "title": "Second Brain for AI 4.2",
+    "stars": 0,
+    "first_seen": "2026-12-26T12:36:27.293185+00:00",
+    "last_seen": "2026-12-26T12:36:27.293185+00:00",
+    "breakout_alerted": false
   }
 }
