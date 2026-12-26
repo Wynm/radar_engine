@@ -2938,5 +2938,19 @@
     "first_seen": "2026-12-26T12:36:27.293185+00:00",
     "last_seen": "2026-12-26T12:36:27.293185+00:00",
     "breakout_alerted": false
+  },
+  "hn_51062875": {
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "stars": 559,
+    "first_seen": "2026-12-26T21:29:44.786341+00:00",
+    "last_seen": "2026-12-26T21:29:44.786341+00:00",
+    "breakout_alerted": false
+  },
+  "ph_754fe029e22b6ea7c29e": {
+    "title": "Google Stitch Skills",
+    "stars": 0,
+    "first_seen": "2026-12-26T21:29:44.786341+00:00",
+    "last_seen": "2026-12-26T21:29:44.786341+00:00",
+    "breakout_alerted": false
   }
 }
