@@ -2952,5 +2952,19 @@
     "first_seen": "2026-12-26T21:29:44.786341+00:00",
     "last_seen": "2026-12-26T21:29:44.786341+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507501733": {
+    "title": "cscsearching/ai-api-price-calculator",
+    "stars": 450,
+    "first_seen": "2026-12-27T04:47:19.806071+00:00",
+    "last_seen": "2026-12-27T04:47:19.806071+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51069669": {
+    "title": "Ask HN: How Would AI Smell?",
+    "stars": 38,
+    "first_seen": "2026-12-27T04:47:19.806071+00:00",
+    "last_seen": "2026-12-27T04:47:19.806071+00:00",
+    "breakout_alerted": false
   }
 }
