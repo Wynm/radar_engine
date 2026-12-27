@@ -2980,5 +2980,26 @@
     "first_seen": "2026-12-27T12:48:39.618284+00:00",
     "last_seen": "2026-12-27T12:48:39.618284+00:00",
     "breakout_alerted": false
+  },
+  "gh_1504236714": {
+    "title": "superdesk-one/superdesk",
+    "stars": 2051,
+    "first_seen": "2026-12-27T21:56:54.499148+00:00",
+    "last_seen": "2026-12-27T21:56:54.499148+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51073598": {
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "stars": 303,
+    "first_seen": "2026-12-27T21:56:54.499148+00:00",
+    "last_seen": "2026-12-27T21:56:54.499148+00:00",
+    "breakout_alerted": false
+  },
+  "ph_671806f4b5bbbe169959": {
+    "title": "Hy4.1-flash",
+    "stars": 0,
+    "first_seen": "2026-12-27T21:56:54.499148+00:00",
+    "last_seen": "2026-12-27T21:56:54.499148+00:00",
+    "breakout_alerted": false
   }
 }
