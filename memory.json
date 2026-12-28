@@ -3001,5 +3001,33 @@
     "first_seen": "2026-12-27T21:56:54.499148+00:00",
     "last_seen": "2026-12-27T21:56:54.499148+00:00",
     "breakout_alerted": false
+  },
+  "gh_1506941140": {
+    "title": "realMatthewhsu/folkbench-mcp",
+    "stars": 518,
+    "first_seen": "2026-12-28T05:14:08.761248+00:00",
+    "last_seen": "2026-12-28T05:14:08.761248+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51079804": {
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "stars": 78,
+    "first_seen": "2026-12-28T05:14:08.761248+00:00",
+    "last_seen": "2026-12-28T05:14:08.761248+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0e7173265ba58eeae3c4": {
+    "title": "Reverse API Engineer",
+    "stars": 0,
+    "first_seen": "2026-12-28T05:14:08.761248+00:00",
+    "last_seen": "2026-12-28T05:14:08.761248+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.34357": {
+    "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+    "stars": 29,
+    "first_seen": "2026-12-28T05:14:08.761248+00:00",
+    "last_seen": "2026-12-28T05:14:08.761248+00:00",
+    "breakout_alerted": false
   }
 }
