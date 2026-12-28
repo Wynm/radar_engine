@@ -3029,5 +3029,47 @@
     "first_seen": "2026-12-28T05:14:08.761248+00:00",
     "last_seen": "2026-12-28T05:14:08.761248+00:00",
     "breakout_alerted": false
+  },
+  "gh_1507014771": {
+    "title": "oy-ai/konyok",
+    "stars": 604,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1513987284": {
+    "title": "ShogunCenter/qoder-cn-api-proxy-free",
+    "stars": 50,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1512276147": {
+    "title": "KrisWuli006/ecommerce-product-image-skill",
+    "stars": 98,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51086663": {
+    "title": "SomebodyGPT – Humans Replace AI",
+    "stars": 205,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
+  },
+  "ph_633bca5ee2312cc07bb2": {
+    "title": "Grind",
+    "stars": 0,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.37610": {
+    "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+    "stars": 30,
+    "first_seen": "2026-12-28T15:49:03.414533+00:00",
+    "last_seen": "2026-12-28T15:49:03.414533+00:00",
+    "breakout_alerted": false
   }
 }
