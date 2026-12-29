@@ -3092,5 +3092,33 @@
     "first_seen": "2026-12-29T01:33:43.495938+00:00",
     "last_seen": "2026-12-29T01:33:43.495938+00:00",
     "breakout_alerted": false
+  },
+  "gh_1516403733": {
+    "title": "andrew-babo/gflow4ai",
+    "stars": 1685,
+    "first_seen": "2026-12-29T14:41:20.494914+00:00",
+    "last_seen": "2026-12-29T14:41:20.494914+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51102198": {
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "stars": 337,
+    "first_seen": "2026-12-29T14:41:20.494914+00:00",
+    "last_seen": "2026-12-29T14:41:20.494914+00:00",
+    "breakout_alerted": false
+  },
+  "ph_e798d065fd8555788913": {
+    "title": "Andromedus",
+    "stars": 0,
+    "first_seen": "2026-12-29T14:41:20.494914+00:00",
+    "last_seen": "2026-12-29T14:41:20.494914+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.45387": {
+    "title": "Look Ahead Together, Act Locally: Learning a Shared Predictive Brain for Multi-Robot Manipulation",
+    "stars": 24,
+    "first_seen": "2026-12-29T14:41:20.494914+00:00",
+    "last_seen": "2026-12-29T14:41:20.494914+00:00",
+    "breakout_alerted": false
   }
 }
