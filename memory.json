@@ -3169,5 +3169,33 @@
     "first_seen": "2026-12-30T05:25:58.689338+00:00",
     "last_seen": "2026-12-30T05:25:58.689338+00:00",
     "breakout_alerted": false
+  },
+  "gh_1510956759": {
+    "title": "Motionsites-AI/cinematic-scroll",
+    "stars": 557,
+    "first_seen": "2026-12-30T13:48:43.653917+00:00",
+    "last_seen": "2026-12-30T13:48:43.653917+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51102137": {
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "stars": 148,
+    "first_seen": "2026-12-30T13:48:43.653917+00:00",
+    "last_seen": "2026-12-30T13:48:43.653917+00:00",
+    "breakout_alerted": false
+  },
+  "ph_601422832d33c9c5be4e": {
+    "title": "Wislet",
+    "stars": 0,
+    "first_seen": "2026-12-30T13:48:43.653917+00:00",
+    "last_seen": "2026-12-30T13:48:43.653917+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.43893": {
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "stars": 30,
+    "first_seen": "2026-12-30T13:48:43.653917+00:00",
+    "last_seen": "2026-12-30T13:48:43.653917+00:00",
+    "breakout_alerted": false
   }
 }
