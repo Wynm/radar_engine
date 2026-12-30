@@ -3197,5 +3197,33 @@
     "first_seen": "2026-12-30T13:48:43.653917+00:00",
     "last_seen": "2026-12-30T13:48:43.653917+00:00",
     "breakout_alerted": false
+  },
+  "gh_1518415022": {
+    "title": "DeadInternetStudios/wet-pixels",
+    "stars": 1743,
+    "first_seen": "2026-12-30T23:22:13.896308+00:00",
+    "last_seen": "2026-12-30T23:22:13.896308+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1518362044": {
+    "title": "QazSmartVision-AI/PalmSDK-Windows-Linux",
+    "stars": 50,
+    "first_seen": "2026-12-30T23:22:13.896308+00:00",
+    "last_seen": "2026-12-30T23:22:13.896308+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51120999": {
+    "title": "Ladybird is now available for Windows",
+    "stars": 812,
+    "first_seen": "2026-12-30T23:22:13.896308+00:00",
+    "last_seen": "2026-12-30T23:22:13.896308+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0ff42d21eacd48232faa": {
+    "title": "Anvil",
+    "stars": 0,
+    "first_seen": "2026-12-30T23:22:13.896308+00:00",
+    "last_seen": "2026-12-30T23:22:13.896308+00:00",
+    "breakout_alerted": false
   }
 }
