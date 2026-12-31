@@ -3288,5 +3288,26 @@
     "first_seen": "2026-12-31T14:00:16.412370+00:00",
     "last_seen": "2026-12-31T14:00:16.412370+00:00",
     "breakout_alerted": false
+  },
+  "gh_1517775349": {
+    "title": "toyxyz/Anime-Character-AI-Guide",
+    "stars": 563,
+    "first_seen": "2026-12-31T23:15:03.002850+00:00",
+    "last_seen": "2026-12-31T23:15:03.002850+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51133672": {
+    "title": "ChatGPT Desktop uploads local code with training and analytics off",
+    "stars": 1239,
+    "first_seen": "2026-12-31T23:15:03.002850+00:00",
+    "last_seen": "2026-12-31T23:15:03.002850+00:00",
+    "breakout_alerted": false
+  },
+  "ph_9c34bdf501028f6fe32e": {
+    "title": "Firecrawl People Search",
+    "stars": 0,
+    "first_seen": "2026-12-31T23:15:03.002850+00:00",
+    "last_seen": "2026-12-31T23:15:03.002850+00:00",
+    "breakout_alerted": false
   }
 }
