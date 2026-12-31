@@ -3225,5 +3225,33 @@
     "first_seen": "2026-12-30T23:22:13.896308+00:00",
     "last_seen": "2026-12-30T23:22:13.896308+00:00",
     "breakout_alerted": false
+  },
+  "gh_1515697284": {
+    "title": "colombo-77/Trapman",
+    "stars": 937,
+    "first_seen": "2026-12-31T05:27:46.974262+00:00",
+    "last_seen": "2026-12-31T05:27:46.974262+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51120884": {
+    "title": "How LLMs work, an intuitive and visual guide",
+    "stars": 886,
+    "first_seen": "2026-12-31T05:27:46.974262+00:00",
+    "last_seen": "2026-12-31T05:27:46.974262+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bf837e5922cc39bb90be": {
+    "title": "git-jukebox",
+    "stars": 0,
+    "first_seen": "2026-12-31T05:27:46.974262+00:00",
+    "last_seen": "2026-12-31T05:27:46.974262+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.47191": {
+    "title": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models",
+    "stars": 28,
+    "first_seen": "2026-12-31T05:27:46.974262+00:00",
+    "last_seen": "2026-12-31T05:27:46.974262+00:00",
+    "breakout_alerted": false
   }
 }
