@@ -3253,5 +3253,40 @@
     "first_seen": "2026-12-31T05:27:46.974262+00:00",
     "last_seen": "2026-12-31T05:27:46.974262+00:00",
     "breakout_alerted": false
+  },
+  "gh_1510680442": {
+    "title": "hmason/pretraining-handbook",
+    "stars": 524,
+    "first_seen": "2026-12-31T14:00:16.412370+00:00",
+    "last_seen": "2026-12-31T14:00:16.412370+00:00",
+    "breakout_alerted": false
+  },
+  "gh_1519021770": {
+    "title": "heartypicket/solana-rust-arbitrage-bot",
+    "stars": 149,
+    "first_seen": "2026-12-31T14:00:16.412370+00:00",
+    "last_seen": "2026-12-31T14:00:16.412370+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51130327": {
+    "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+    "stars": 301,
+    "first_seen": "2026-12-31T14:00:16.412370+00:00",
+    "last_seen": "2026-12-31T14:00:16.412370+00:00",
+    "breakout_alerted": false
+  },
+  "ph_33f2ae97818354edc44a": {
+    "title": "Notion Custom Blocks",
+    "stars": 0,
+    "first_seen": "2026-12-31T14:00:16.412370+00:00",
+    "last_seen": "2026-12-31T14:00:16.412370+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.48479": {
+    "title": "R-DiT: Recursive Diffusion Transformers",
+    "stars": 21,
+    "first_seen": "2026-12-31T14:00:16.412370+00:00",
+    "last_seen": "2026-12-31T14:00:16.412370+00:00",
+    "breakout_alerted": false
   }
 }
