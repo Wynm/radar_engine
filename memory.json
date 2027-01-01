@@ -3358,5 +3358,33 @@
     "first_seen": "2027-01-01T14:39:55.225671+00:00",
     "last_seen": "2027-01-01T14:39:55.225671+00:00",
     "breakout_alerted": false
+  },
+  "gh_1512637949": {
+    "title": "lusor-ai/blood-phone",
+    "stars": 546,
+    "first_seen": "2027-01-01T23:21:08.638468+00:00",
+    "last_seen": "2027-01-01T23:21:08.638468+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51147014": {
+    "title": "Ask HN: What tools are you using to avoid AI lock in?",
+    "stars": 67,
+    "first_seen": "2027-01-01T23:21:08.638468+00:00",
+    "last_seen": "2027-01-01T23:21:08.638468+00:00",
+    "breakout_alerted": false
+  },
+  "ph_8b2856a43560f5c4cfe9": {
+    "title": "DoTell",
+    "stars": 0,
+    "first_seen": "2027-01-01T23:21:08.638468+00:00",
+    "last_seen": "2027-01-01T23:21:08.638468+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.39189": {
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "stars": 21,
+    "first_seen": "2027-01-01T23:21:08.638468+00:00",
+    "last_seen": "2027-01-01T23:21:08.638468+00:00",
+    "breakout_alerted": false
   }
 }
