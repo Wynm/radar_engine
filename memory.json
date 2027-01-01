@@ -3330,5 +3330,33 @@
     "first_seen": "2027-01-01T05:48:32.509154+00:00",
     "last_seen": "2027-01-01T05:48:32.509154+00:00",
     "breakout_alerted": false
+  },
+  "gh_1511170199": {
+    "title": "wellmade-play/deepseek-jailbreak-proxy",
+    "stars": 521,
+    "first_seen": "2027-01-01T14:39:55.225671+00:00",
+    "last_seen": "2027-01-01T14:39:55.225671+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51146184": {
+    "title": "localhost has automatic subdomains",
+    "stars": 170,
+    "first_seen": "2027-01-01T14:39:55.225671+00:00",
+    "last_seen": "2027-01-01T14:39:55.225671+00:00",
+    "breakout_alerted": false
+  },
+  "ph_0eca9f690454fd5d79bb": {
+    "title": "Blober.io",
+    "stars": 0,
+    "first_seen": "2027-01-01T14:39:55.225671+00:00",
+    "last_seen": "2027-01-01T14:39:55.225671+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.51192": {
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "stars": 24,
+    "first_seen": "2027-01-01T14:39:55.225671+00:00",
+    "last_seen": "2027-01-01T14:39:55.225671+00:00",
+    "breakout_alerted": false
   }
 }
