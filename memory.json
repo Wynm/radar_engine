@@ -3309,5 +3309,26 @@
     "first_seen": "2026-12-31T23:15:03.002850+00:00",
     "last_seen": "2026-12-31T23:15:03.002850+00:00",
     "breakout_alerted": false
+  },
+  "gh_1514255185": {
+    "title": "abedelez/assemblium",
+    "stars": 541,
+    "first_seen": "2027-01-01T05:48:32.509154+00:00",
+    "last_seen": "2027-01-01T05:48:32.509154+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51139415": {
+    "title": "Honest errors or fraud? AI audits of scientific papers raise host of questions",
+    "stars": 166,
+    "first_seen": "2027-01-01T05:48:32.509154+00:00",
+    "last_seen": "2027-01-01T05:48:32.509154+00:00",
+    "breakout_alerted": false
+  },
+  "ph_c1ab711002a747b0d0ad": {
+    "title": "0security",
+    "stars": 0,
+    "first_seen": "2027-01-01T05:48:32.509154+00:00",
+    "last_seen": "2027-01-01T05:48:32.509154+00:00",
+    "breakout_alerted": false
   }
 }
