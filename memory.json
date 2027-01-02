@@ -3414,5 +3414,26 @@
     "first_seen": "2027-01-02T05:15:26.285986+00:00",
     "last_seen": "2027-01-02T05:15:26.285986+00:00",
     "breakout_alerted": false
+  },
+  "hn_51152617": {
+    "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+    "stars": 240,
+    "first_seen": "2027-01-02T13:12:57.266173+00:00",
+    "last_seen": "2027-01-02T13:12:57.266173+00:00",
+    "breakout_alerted": false
+  },
+  "ph_bc080b16c6601f74adc4": {
+    "title": "Fluid",
+    "stars": 0,
+    "first_seen": "2027-01-02T13:12:57.266173+00:00",
+    "last_seen": "2027-01-02T13:12:57.266173+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.48539": {
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "stars": 43,
+    "first_seen": "2027-01-02T13:12:57.266173+00:00",
+    "last_seen": "2027-01-02T13:12:57.266173+00:00",
+    "breakout_alerted": false
   }
 }
