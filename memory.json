@@ -3386,5 +3386,33 @@
     "first_seen": "2027-01-01T23:21:08.638468+00:00",
     "last_seen": "2027-01-01T23:21:08.638468+00:00",
     "breakout_alerted": false
+  },
+  "gh_1512269399": {
+    "title": "alesha-pro/Tundra",
+    "stars": 531,
+    "first_seen": "2027-01-02T05:15:26.285986+00:00",
+    "last_seen": "2027-01-02T05:15:26.285986+00:00",
+    "breakout_alerted": false
+  },
+  "hn_51154827": {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "stars": 126,
+    "first_seen": "2027-01-02T05:15:26.285986+00:00",
+    "last_seen": "2027-01-02T05:15:26.285986+00:00",
+    "breakout_alerted": false
+  },
+  "ph_1803ad54779b5a5b2916": {
+    "title": "Skope",
+    "stars": 0,
+    "first_seen": "2027-01-02T05:15:26.285986+00:00",
+    "last_seen": "2027-01-02T05:15:26.285986+00:00",
+    "breakout_alerted": false
+  },
+  "hf_2612.49973": {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "stars": 28,
+    "first_seen": "2027-01-02T05:15:26.285986+00:00",
+    "last_seen": "2027-01-02T05:15:26.285986+00:00",
+    "breakout_alerted": false
   }
 }
